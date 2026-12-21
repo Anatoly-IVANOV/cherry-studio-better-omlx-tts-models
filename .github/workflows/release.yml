@@ -257,7 +257,7 @@ jobs:
             echo "all-hit=false" >> "$GITHUB_OUTPUT"
             echo "needs-agent-runtimes=true" >> "$GITHUB_OUTPUT"
           fi
-      - uses: pnpm/action-setup@v5
+      - uses: pnpm/action-setup@v6
         if: steps.js-cache.outputs.all-hit != 'true'
       - name: Locate pnpm store
         id: store
